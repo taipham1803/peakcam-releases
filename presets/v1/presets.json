@@ -1,0 +1,1606 @@
+[
+ {
+  "id": "standard",
+  "name": "Standard",
+  "category": "essentials",
+  "tier": "free",
+  "tagline": "Clean, true-to-life color.",
+  "iso": "100",
+  "swatch": "#B9B2A4",
+  "color": {
+   "film_response": 0.0,
+   "contrast": 1.45,
+   "mid_grey": 0.44,
+   "skin_protect": 0.0
+  },
+  "effects": {
+   "grain_amount": 0,
+   "grain_size": 0.0012,
+   "grain_chroma": 0.15,
+   "vignette_amount": 0
+  }
+ },
+ {
+  "id": "zero",
+  "name": "Zero",
+  "category": "essentials",
+  "tier": "pro",
+  "tagline": "Unprocessed look. Natural contrast, honest shadows.",
+  "iso": "64",
+  "swatch": "#8F8A80",
+  "color": {
+   "film_response": 0.35,
+   "contrast": 1.2,
+   "mid_grey": 0.44,
+   "skin_protect": 0.0
+  },
+  "effects": {
+   "grain_amount": 0.05,
+   "grain_size": 0.0012,
+   "grain_chroma": 0.15,
+   "vignette_amount": 0
+  }
+ },
+ {
+  "id": "golden-400",
+  "name": "Golden 400",
+  "category": "color-film",
+  "tier": "free",
+  "tagline": "Warm peach skin, soft highlights, gentle lift.",
+  "iso": "400",
+  "swatch": "#E3A55B",
+  "color": {
+   "film_response": 0.6,
+   "contrast": 1.3,
+   "mid_grey": 0.44,
+   "skin_protect": 0.7,
+   "temperature": 0.22,
+   "tint": 0.08,
+   "fade": 0.035,
+   "white_clip": 0.975,
+   "saturation": -0.08,
+   "vibrance": 0.05,
+   "curve_master": [
+    {
+     "x": 0,
+     "y": 0.035
+    },
+    {
+     "x": 0.12,
+     "y": 0.14
+    },
+    {
+     "x": 0.3,
+     "y": 0.31
+    },
+    {
+     "x": 0.5,
+     "y": 0.51
+    },
+    {
+     "x": 0.72,
+     "y": 0.74
+    },
+    {
+     "x": 0.9,
+     "y": 0.91
+    },
+    {
+     "x": 1,
+     "y": 0.975
+    }
+   ],
+   "hsl": {
+    "red": {
+     "hue": 0,
+     "sat": -0.05,
+     "lum": 0.15
+    },
+    "orange": {
+     "hue": 1,
+     "sat": 0.03,
+     "lum": 0.3
+    },
+    "yellow": {
+     "hue": -6,
+     "sat": -0.12,
+     "lum": 0
+    },
+    "green": {
+     "hue": 14,
+     "sat": -0.24,
+     "lum": -0.2
+    },
+    "aqua": {
+     "hue": -6,
+     "sat": -0.1,
+     "lum": 0
+    },
+    "blue": {
+     "hue": -6,
+     "sat": -0.1,
+     "lum": -0.3
+    },
+    "purple": {
+     "hue": 0,
+     "sat": -0.1,
+     "lum": 0
+    },
+    "magenta": {
+     "hue": 0,
+     "sat": -0.1,
+     "lum": 0
+    }
+   },
+   "split": {
+    "shadow_hue": 195,
+    "shadow_sat": 0.15,
+    "highlight_hue": 60,
+    "highlight_sat": 0.18,
+    "balance": 0.1
+   }
+  },
+  "effects": {
+   "grain_amount": 0.25,
+   "grain_size": 0.0012,
+   "grain_chroma": 0.15,
+   "vignette_amount": 0.15,
+   "halation_amount": 0.15
+  }
+ },
+ {
+  "id": "golden-160",
+  "name": "Golden 160",
+  "category": "color-film",
+  "tier": "pro",
+  "tagline": "Finer, cooler sibling. Weddings & daylight portraits.",
+  "iso": "160",
+  "swatch": "#E8C9A0",
+  "color": {
+   "film_response": 0.6,
+   "contrast": 1.25,
+   "mid_grey": 0.44,
+   "skin_protect": 0.75,
+   "temperature": 0.1,
+   "tint": 0.05,
+   "fade": 0.025,
+   "white_clip": 0.98,
+   "saturation": -0.12,
+   "hsl": {
+    "orange": {
+     "hue": 0,
+     "sat": 0,
+     "lum": 0.3
+    },
+    "green": {
+     "hue": 10,
+     "sat": -0.25,
+     "lum": -0.1
+    },
+    "blue": {
+     "hue": -4,
+     "sat": -0.12,
+     "lum": 0
+    }
+   },
+   "split": {
+    "shadow_hue": 200,
+    "shadow_sat": 0.12,
+    "highlight_hue": 70,
+    "highlight_sat": 0.1
+   }
+  },
+  "effects": {
+   "grain_amount": 0.15,
+   "grain_size": 0.001,
+   "grain_chroma": 0.15,
+   "vignette_amount": 0.15
+  }
+ },
+ {
+  "id": "sunny-200",
+  "name": "Sunny 200",
+  "category": "color-film",
+  "tier": "free",
+  "tagline": "Golden-hour warmth in a cheap yellow box.",
+  "iso": "200",
+  "swatch": "#F2C14E",
+  "color": {
+   "film_response": 0.6,
+   "contrast": 1.5,
+   "mid_grey": 0.44,
+   "skin_protect": 0.55,
+   "temperature": 0.3,
+   "tint": 0.04,
+   "fade": 0.02,
+   "saturation": 0.05,
+   "hsl": {
+    "yellow": {
+     "hue": -4,
+     "sat": 0.12,
+     "lum": 0.1
+    },
+    "orange": {
+     "hue": -2,
+     "sat": 0.06,
+     "lum": 0.1
+    },
+    "green": {
+     "hue": 10,
+     "sat": -0.1,
+     "lum": 0
+    },
+    "blue": {
+     "hue": -8,
+     "sat": -0.05,
+     "lum": -0.2
+    }
+   },
+   "split": {
+    "shadow_hue": 30,
+    "shadow_sat": 0.1,
+    "highlight_hue": 75,
+    "highlight_sat": 0.2
+   }
+  },
+  "effects": {
+   "grain_amount": 0.3,
+   "grain_size": 0.0012,
+   "grain_chroma": 0.15,
+   "vignette_amount": 0.2,
+   "halation_amount": 0.2
+  }
+ },
+ {
+  "id": "daily-400",
+  "name": "Daily 400",
+  "category": "color-film",
+  "tier": "pro",
+  "tagline": "Everyday drugstore film. Punchy greens, cool shadows.",
+  "iso": "400",
+  "swatch": "#6FA36B",
+  "color": {
+   "film_response": 0.6,
+   "contrast": 1.55,
+   "mid_grey": 0.44,
+   "skin_protect": 0.55,
+   "temperature": -0.02,
+   "tint": -0.08,
+   "fade": 0.03,
+   "saturation": 0.04,
+   "hsl": {
+    "green": {
+     "hue": -6,
+     "sat": 0.1,
+     "lum": -0.1
+    },
+    "aqua": {
+     "hue": -4,
+     "sat": 0.08,
+     "lum": 0
+    },
+    "red": {
+     "hue": 2,
+     "sat": 0.04,
+     "lum": 0
+    },
+    "orange": {
+     "hue": 0,
+     "sat": 0,
+     "lum": 0.1
+    }
+   },
+   "split": {
+    "shadow_hue": 170,
+    "shadow_sat": 0.22,
+    "highlight_hue": 80,
+    "highlight_sat": 0.1
+   }
+  },
+  "effects": {
+   "grain_amount": 0.32,
+   "grain_size": 0.0012,
+   "grain_chroma": 0.15,
+   "vignette_amount": 0.15
+  }
+ },
+ {
+  "id": "ultra-800",
+  "name": "Ultra 800",
+  "category": "color-film",
+  "tier": "pro",
+  "tagline": "Rich, saturated, contrasty. Built for low light.",
+  "iso": "800",
+  "swatch": "#D9534F",
+  "color": {
+   "film_response": 0.6,
+   "contrast": 1.7,
+   "mid_grey": 0.44,
+   "skin_protect": 0.55,
+   "temperature": 0.12,
+   "fade": 0.02,
+   "saturation": 0.15,
+   "vibrance": 0.1,
+   "hsl": {
+    "red": {
+     "hue": -2,
+     "sat": 0.12,
+     "lum": 0
+    },
+    "blue": {
+     "hue": -4,
+     "sat": 0.1,
+     "lum": -0.2
+    }
+   },
+   "split": {
+    "shadow_hue": 210,
+    "shadow_sat": 0.12,
+    "highlight_hue": 50,
+    "highlight_sat": 0.12
+   }
+  },
+  "effects": {
+   "grain_amount": 0.45,
+   "grain_size": 0.0016,
+   "grain_chroma": 0.25,
+   "vignette_amount": 0.15,
+   "halation_amount": 0.25
+  }
+ },
+ {
+  "id": "pastel-100",
+  "name": "Pastel 100",
+  "category": "color-film",
+  "tier": "pro",
+  "tagline": "Airy, faded, cool. Soft blue morning.",
+  "iso": "100",
+  "swatch": "#9EC5D8",
+  "color": {
+   "film_response": 0.6,
+   "contrast": 1.2,
+   "mid_grey": 0.44,
+   "skin_protect": 0.55,
+   "temperature": -0.15,
+   "tint": -0.05,
+   "fade": 0.06,
+   "white_clip": 0.96,
+   "saturation": -0.15,
+   "curve_master": [
+    {
+     "x": 0,
+     "y": 0.06
+    },
+    {
+     "x": 0.25,
+     "y": 0.26
+    },
+    {
+     "x": 0.5,
+     "y": 0.5
+    },
+    {
+     "x": 0.75,
+     "y": 0.76
+    },
+    {
+     "x": 1,
+     "y": 0.96
+    }
+   ],
+   "hsl": {
+    "green": {
+     "hue": 10,
+     "sat": -0.25,
+     "lum": 0
+    },
+    "blue": {
+     "hue": -8,
+     "sat": -0.05,
+     "lum": 0
+    }
+   },
+   "split": {
+    "shadow_hue": 210,
+    "shadow_sat": 0.25,
+    "highlight_hue": 60,
+    "highlight_sat": 0.1
+   }
+  },
+  "effects": {
+   "grain_amount": 0.15,
+   "grain_size": 0.0012,
+   "grain_chroma": 0.15,
+   "vignette_amount": 0.15
+  }
+ },
+ {
+  "id": "kiosk-200",
+  "name": "Kiosk 200",
+  "category": "color-film",
+  "tier": "pro",
+  "tagline": "One-hour-photo nostalgia: magenta tint, warm mids.",
+  "iso": "200",
+  "swatch": "#E58FAE",
+  "color": {
+   "film_response": 0.6,
+   "contrast": 1.4,
+   "mid_grey": 0.44,
+   "skin_protect": 0.55,
+   "temperature": 0.15,
+   "tint": 0.18,
+   "fade": 0.05,
+   "saturation": -0.05,
+   "split": {
+    "shadow_hue": 300,
+    "shadow_sat": 0.12,
+    "highlight_hue": 50,
+    "highlight_sat": 0.15
+   }
+  },
+  "effects": {
+   "grain_amount": 0.35,
+   "grain_size": 0.0012,
+   "grain_chroma": 0.15,
+   "vignette_amount": 0.25,
+   "light_leak": 0.15
+  }
+ },
+ {
+  "id": "chrome-classic",
+  "name": "Chrome Classic",
+  "category": "slide",
+  "tier": "free",
+  "tagline": "Muted documentary color with weight in the shadows.",
+  "iso": "100",
+  "swatch": "#7E8C84",
+  "color": {
+   "film_response": 0.6,
+   "contrast": 1.6,
+   "mid_grey": 0.44,
+   "skin_protect": 0.6,
+   "temperature": 0.04,
+   "tint": -0.05,
+   "fade": 0.015,
+   "white_clip": 0.985,
+   "saturation": -0.18,
+   "curve_master": [
+    {
+     "x": 0,
+     "y": 0.015
+    },
+    {
+     "x": 0.1,
+     "y": 0.07
+    },
+    {
+     "x": 0.28,
+     "y": 0.24
+    },
+    {
+     "x": 0.5,
+     "y": 0.5
+    },
+    {
+     "x": 0.75,
+     "y": 0.78
+    },
+    {
+     "x": 0.92,
+     "y": 0.93
+    },
+    {
+     "x": 1,
+     "y": 0.985
+    }
+   ],
+   "hsl": {
+    "red": {
+     "hue": 4,
+     "sat": -0.1,
+     "lum": -0.2
+    },
+    "orange": {
+     "hue": 0,
+     "sat": -0.08,
+     "lum": 0
+    },
+    "yellow": {
+     "hue": 6,
+     "sat": -0.15,
+     "lum": -0.2
+    },
+    "green": {
+     "hue": 14,
+     "sat": -0.3,
+     "lum": -0.6
+    },
+    "aqua": {
+     "hue": -10,
+     "sat": -0.1,
+     "lum": -0.5
+    },
+    "blue": {
+     "hue": -4,
+     "sat": -0.1,
+     "lum": -0.9
+    },
+    "purple": {
+     "hue": 0,
+     "sat": -0.25,
+     "lum": 0
+    },
+    "magenta": {
+     "hue": 0,
+     "sat": -0.25,
+     "lum": 0
+    }
+   },
+   "split": {
+    "shadow_hue": 205,
+    "shadow_sat": 0.22,
+    "highlight_hue": 65,
+    "highlight_sat": 0.15,
+    "balance": -0.05
+   }
+  },
+  "effects": {
+   "grain_amount": 0.18,
+   "grain_size": 0.0012,
+   "grain_chroma": 0.15,
+   "vignette_amount": 0.12
+  }
+ },
+ {
+  "id": "positive",
+  "name": "Positive",
+  "category": "slide",
+  "tier": "free",
+  "tagline": "Bold slide-film snap: deep blacks, vivid blues & reds.",
+  "iso": "100",
+  "swatch": "#2F6FB5",
+  "color": {
+   "film_response": 0.75,
+   "contrast": 1.85,
+   "mid_grey": 0.44,
+   "skin_protect": 0.65,
+   "saturation": 0.12,
+   "vibrance": 0.08,
+   "curve_master": [
+    {
+     "x": 0,
+     "y": 0
+    },
+    {
+     "x": 0.1,
+     "y": 0.05
+    },
+    {
+     "x": 0.25,
+     "y": 0.19
+    },
+    {
+     "x": 0.5,
+     "y": 0.5
+    },
+    {
+     "x": 0.75,
+     "y": 0.82
+    },
+    {
+     "x": 0.9,
+     "y": 0.94
+    },
+    {
+     "x": 1,
+     "y": 1
+    }
+   ],
+   "hsl": {
+    "red": {
+     "hue": -2,
+     "sat": 0.12,
+     "lum": -0.3
+    },
+    "orange": {
+     "hue": -2,
+     "sat": 0.06,
+     "lum": -0.1
+    },
+    "yellow": {
+     "hue": -4,
+     "sat": 0.06,
+     "lum": 0.1
+    },
+    "green": {
+     "hue": 4,
+     "sat": 0.1,
+     "lum": -0.5
+    },
+    "aqua": {
+     "hue": -4,
+     "sat": 0.12,
+     "lum": -0.3
+    },
+    "blue": {
+     "hue": -6,
+     "sat": 0.18,
+     "lum": -0.7
+    },
+    "purple": {
+     "hue": 0,
+     "sat": 0.08,
+     "lum": 0
+    },
+    "magenta": {
+     "hue": 0,
+     "sat": 0.08,
+     "lum": 0
+    }
+   },
+   "split": {
+    "shadow_hue": 225,
+    "shadow_sat": 0.1,
+    "highlight_hue": 70,
+    "highlight_sat": 0.08
+   }
+  },
+  "effects": {
+   "grain_amount": 0.12,
+   "grain_size": 0.0012,
+   "grain_chroma": 0.15,
+   "vignette_amount": 0.2
+  }
+ },
+ {
+  "id": "vivid-50",
+  "name": "Vivid 50",
+  "category": "slide",
+  "tier": "pro",
+  "tagline": "Landscape slide film. Electric greens, saturated skies.",
+  "iso": "50",
+  "swatch": "#3E9E5A",
+  "color": {
+   "film_response": 0.8,
+   "contrast": 1.9,
+   "mid_grey": 0.44,
+   "skin_protect": 0.8,
+   "saturation": 0.25,
+   "vibrance": 0.15,
+   "hsl": {
+    "green": {
+     "hue": -4,
+     "sat": 0.2,
+     "lum": -0.3
+    },
+    "blue": {
+     "hue": -6,
+     "sat": 0.2,
+     "lum": -0.6
+    },
+    "red": {
+     "hue": -4,
+     "sat": 0.15,
+     "lum": 0
+    },
+    "magenta": {
+     "hue": 0,
+     "sat": 0.15,
+     "lum": 0
+    }
+   },
+   "split": {
+    "shadow_hue": 260,
+    "shadow_sat": 0.1,
+    "highlight_hue": 60,
+    "highlight_sat": 0.05
+   }
+  },
+  "effects": {
+   "grain_amount": 0.08,
+   "grain_size": 0.0009,
+   "grain_chroma": 0.15,
+   "vignette_amount": 0.18
+  }
+ },
+ {
+  "id": "slide-100",
+  "name": "Slide 100",
+  "category": "slide",
+  "tier": "pro",
+  "tagline": "Balanced, clean transparency look.",
+  "iso": "100",
+  "swatch": "#5B86B0",
+  "color": {
+   "film_response": 0.6,
+   "contrast": 1.65,
+   "mid_grey": 0.44,
+   "skin_protect": 0.55,
+   "saturation": 0.06,
+   "hsl": {
+    "blue": {
+     "hue": -3,
+     "sat": 0.08,
+     "lum": -0.3
+    },
+    "green": {
+     "hue": 2,
+     "sat": 0.04,
+     "lum": 0
+    }
+   },
+   "split": {
+    "shadow_hue": 220,
+    "shadow_sat": 0.06,
+    "highlight_hue": 60,
+    "highlight_sat": 0.04
+   }
+  },
+  "effects": {
+   "grain_amount": 0.1,
+   "grain_size": 0.0012,
+   "grain_chroma": 0.15,
+   "vignette_amount": 0.12
+  }
+ },
+ {
+  "id": "azure-100",
+  "name": "Azure 100",
+  "category": "slide",
+  "tier": "pro",
+  "tagline": "Cool, crisp, cyan-leaning skies and clean whites.",
+  "iso": "100",
+  "swatch": "#3BA3C9",
+  "color": {
+   "film_response": 0.6,
+   "contrast": 1.7,
+   "mid_grey": 0.44,
+   "skin_protect": 0.55,
+   "temperature": -0.12,
+   "saturation": 0.08,
+   "hsl": {
+    "blue": {
+     "hue": -10,
+     "sat": 0.15,
+     "lum": -0.2
+    },
+    "aqua": {
+     "hue": -6,
+     "sat": 0.15,
+     "lum": 0
+    },
+    "yellow": {
+     "hue": 0,
+     "sat": -0.1,
+     "lum": 0
+    }
+   },
+   "split": {
+    "shadow_hue": 200,
+    "shadow_sat": 0.15,
+    "highlight_hue": 190,
+    "highlight_sat": 0.05
+   }
+  },
+  "effects": {
+   "grain_amount": 0.1,
+   "grain_size": 0.0012,
+   "grain_chroma": 0.15,
+   "vignette_amount": 0.15
+  }
+ },
+ {
+  "id": "tungsten-500",
+  "name": "Tungsten 500",
+  "category": "cinema",
+  "tier": "pro",
+  "tagline": "Night-city cine stock with glowing red halation.",
+  "iso": "500",
+  "swatch": "#C0392B",
+  "color": {
+   "film_response": 0.6,
+   "contrast": 1.5,
+   "mid_grey": 0.44,
+   "skin_protect": 0.6,
+   "temperature": -0.25,
+   "tint": 0.02,
+   "fade": 0.03,
+   "saturation": 0.05,
+   "hsl": {
+    "red": {
+     "hue": -4,
+     "sat": 0.1,
+     "lum": 0
+    },
+    "orange": {
+     "hue": -6,
+     "sat": 0.05,
+     "lum": 0
+    },
+    "aqua": {
+     "hue": -6,
+     "sat": 0.1,
+     "lum": 0
+    },
+    "blue": {
+     "hue": -6,
+     "sat": 0.05,
+     "lum": -0.2
+    }
+   },
+   "split": {
+    "shadow_hue": 200,
+    "shadow_sat": 0.25,
+    "highlight_hue": 45,
+    "highlight_sat": 0.1
+   }
+  },
+  "effects": {
+   "grain_amount": 0.35,
+   "grain_size": 0.0012,
+   "grain_chroma": 0.15,
+   "vignette_amount": 0.15,
+   "halation_amount": 0.75,
+   "halation_threshold": 0.55,
+   "halation_radius": 0.03,
+   "halation_hue": 25,
+   "bloom_amount": 0.15
+  }
+ },
+ {
+  "id": "cine-250d",
+  "name": "Cine 250D",
+  "category": "cinema",
+  "tier": "pro",
+  "tagline": "Daylight motion-picture film: wide latitude, gentle color.",
+  "iso": "250",
+  "swatch": "#D4A373",
+  "color": {
+   "film_response": 0.6,
+   "contrast": 1.3,
+   "mid_grey": 0.44,
+   "skin_protect": 0.55,
+   "temperature": 0.05,
+   "fade": 0.04,
+   "white_clip": 0.97,
+   "saturation": -0.06,
+   "split": {
+    "shadow_hue": 190,
+    "shadow_sat": 0.15,
+    "highlight_hue": 50,
+    "highlight_sat": 0.12
+   }
+  },
+  "effects": {
+   "grain_amount": 0.22,
+   "grain_size": 0.0012,
+   "grain_chroma": 0.15,
+   "vignette_amount": 0.15,
+   "halation_amount": 0.3,
+   "halation_hue": 20
+  }
+ },
+ {
+  "id": "teal-night",
+  "name": "Teal Night",
+  "category": "cinema",
+  "tier": "pro",
+  "tagline": "Blockbuster teal shadows, amber skin.",
+  "iso": "800",
+  "swatch": "#1F7A7A",
+  "color": {
+   "film_response": 0.6,
+   "contrast": 1.6,
+   "mid_grey": 0.44,
+   "skin_protect": 0.8,
+   "saturation": 0.0,
+   "hsl": {
+    "blue": {
+     "hue": -20,
+     "sat": -0.1,
+     "lum": 0
+    },
+    "aqua": {
+     "hue": -5,
+     "sat": 0.1,
+     "lum": 0
+    },
+    "green": {
+     "hue": 30,
+     "sat": -0.4,
+     "lum": 0
+    },
+    "orange": {
+     "hue": -2,
+     "sat": 0.1,
+     "lum": 0.1
+    }
+   },
+   "split": {
+    "shadow_hue": 195,
+    "shadow_sat": 0.45,
+    "highlight_hue": 55,
+    "highlight_sat": 0.25
+   }
+  },
+  "effects": {
+   "grain_amount": 0.25,
+   "grain_size": 0.0012,
+   "grain_chroma": 0.15,
+   "vignette_amount": 0.25,
+   "halation_amount": 0.2
+  }
+ },
+ {
+  "id": "bleach",
+  "name": "Bleach",
+  "category": "cinema",
+  "tier": "pro",
+  "tagline": "Bleach-bypass grit: silvery, low saturation, hard contrast.",
+  "iso": "400",
+  "swatch": "#9AA0A6",
+  "color": {
+   "film_response": 0.85,
+   "contrast": 2.1,
+   "mid_grey": 0.44,
+   "skin_protect": 0.55,
+   "saturation": -0.45,
+   "fade": 0.0
+  },
+  "effects": {
+   "grain_amount": 0.4,
+   "grain_size": 0.0012,
+   "grain_chroma": 0.15,
+   "vignette_amount": 0.3
+  }
+ },
+ {
+  "id": "instant-square",
+  "name": "Instant Square",
+  "category": "instant",
+  "tier": "free",
+  "tagline": "Creamy instant print: lifted blacks, warm cast.",
+  "iso": "640",
+  "swatch": "#F3E3C3",
+  "color": {
+   "film_response": 0.6,
+   "contrast": 1.25,
+   "mid_grey": 0.44,
+   "skin_protect": 0.55,
+   "temperature": 0.2,
+   "tint": 0.12,
+   "fade": 0.07,
+   "white_clip": 0.95,
+   "saturation": -0.1,
+   "split": {
+    "shadow_hue": 180,
+    "shadow_sat": 0.15,
+    "highlight_hue": 70,
+    "highlight_sat": 0.15
+   }
+  },
+  "effects": {
+   "grain_amount": 0.2,
+   "grain_size": 0.0012,
+   "grain_chroma": 0.15,
+   "vignette_amount": 0.35,
+   "chromatic_aberration": 0.2,
+   "bloom_amount": 0.15
+  }
+ },
+ {
+  "id": "instant-wide",
+  "name": "Instant Wide",
+  "category": "instant",
+  "tier": "pro",
+  "tagline": "Brighter, punchier instant film.",
+  "iso": "800",
+  "swatch": "#F6D7A7",
+  "color": {
+   "film_response": 0.6,
+   "contrast": 1.4,
+   "mid_grey": 0.44,
+   "skin_protect": 0.55,
+   "temperature": 0.1,
+   "tint": 0.05,
+   "fade": 0.05,
+   "white_clip": 0.96,
+   "saturation": 0.05
+  },
+  "effects": {
+   "grain_amount": 0.18,
+   "grain_size": 0.0012,
+   "grain_chroma": 0.15,
+   "vignette_amount": 0.25,
+   "bloom_amount": 0.1
+  }
+ },
+ {
+  "id": "sunbleached",
+  "name": "Sun-Bleached",
+  "category": "instant",
+  "tier": "pro",
+  "tagline": "An old print left on the dashboard all summer.",
+  "iso": "600",
+  "swatch": "#E9C7B0",
+  "color": {
+   "film_response": 0.6,
+   "contrast": 1.1,
+   "mid_grey": 0.44,
+   "skin_protect": 0.55,
+   "temperature": 0.25,
+   "tint": 0.15,
+   "fade": 0.12,
+   "white_clip": 0.92,
+   "saturation": -0.35,
+   "split": {
+    "shadow_hue": 190,
+    "shadow_sat": 0.25,
+    "highlight_hue": 40,
+    "highlight_sat": 0.2
+   }
+  },
+  "effects": {
+   "grain_amount": 0.25,
+   "grain_size": 0.0012,
+   "grain_chroma": 0.15,
+   "vignette_amount": 0.3,
+   "light_leak": 0.2
+  }
+ },
+ {
+  "id": "instant-mono",
+  "name": "Instant Mono",
+  "category": "instant",
+  "tier": "pro",
+  "tagline": "Silvery instant black & white.",
+  "iso": "640",
+  "swatch": "#CFCBC4",
+  "color": {
+   "film_response": 0.6,
+   "contrast": 1.4,
+   "mid_grey": 0.44,
+   "skin_protect": 0.55,
+   "monochrome": 1.0,
+   "fade": 0.06,
+   "white_clip": 0.95,
+   "split": {
+    "shadow_hue": 60,
+    "shadow_sat": 0.05
+   }
+  },
+  "effects": {
+   "grain_amount": 0.25,
+   "grain_size": 0.0012,
+   "grain_chroma": 0.15,
+   "vignette_amount": 0.35
+  }
+ },
+ {
+  "id": "ccd-2003",
+  "name": "CCD 2003",
+  "category": "digicam",
+  "tier": "free",
+  "tagline": "Early-2000s pocket camera: cool, crisp, a little clipped.",
+  "iso": "200",
+  "swatch": "#8FB8DE",
+  "color": {
+   "film_response": 0.3,
+   "contrast": 1.5,
+   "mid_grey": 0.44,
+   "skin_protect": 0.55,
+   "temperature": -0.1,
+   "tint": -0.03,
+   "saturation": 0.1,
+   "curve_master": [
+    {
+     "x": 0,
+     "y": 0.04
+    },
+    {
+     "x": 0.2,
+     "y": 0.18
+    },
+    {
+     "x": 0.5,
+     "y": 0.52
+    },
+    {
+     "x": 0.8,
+     "y": 0.86
+    },
+    {
+     "x": 1,
+     "y": 1
+    }
+   ],
+   "hsl": {
+    "green": {
+     "hue": -10,
+     "sat": 0.05,
+     "lum": 0
+    },
+    "blue": {
+     "hue": -4,
+     "sat": 0.1,
+     "lum": 0
+    }
+   }
+  },
+  "effects": {
+   "grain_amount": 0.2,
+   "grain_size": 0.0012,
+   "grain_chroma": 0.7,
+   "vignette_amount": 0.1,
+   "chromatic_aberration": 0.35,
+   "bloom_amount": 0.2
+  }
+ },
+ {
+  "id": "y2k-flash",
+  "name": "Y2K Flash",
+  "category": "digicam",
+  "tier": "pro",
+  "tagline": "Party flash: warm skin, deep background, glossy highlights.",
+  "iso": "400",
+  "swatch": "#F7A072",
+  "color": {
+   "film_response": 0.4,
+   "contrast": 1.7,
+   "mid_grey": 0.44,
+   "skin_protect": 0.55,
+   "temperature": 0.25,
+   "tint": 0.08,
+   "saturation": 0.1
+  },
+  "effects": {
+   "grain_amount": 0.25,
+   "grain_size": 0.0012,
+   "grain_chroma": 0.6,
+   "vignette_amount": 0.45,
+   "bloom_amount": 0.3,
+   "chromatic_aberration": 0.3
+  }
+ },
+ {
+  "id": "camcorder-98",
+  "name": "Camcorder 98",
+  "category": "digicam",
+  "tier": "pro",
+  "tagline": "Home-video softness with smeary color.",
+  "iso": "100",
+  "swatch": "#A9C5A0",
+  "color": {
+   "film_response": 0.3,
+   "contrast": 1.3,
+   "mid_grey": 0.44,
+   "skin_protect": 0.55,
+   "temperature": 0.05,
+   "tint": -0.05,
+   "fade": 0.05,
+   "saturation": -0.05
+  },
+  "effects": {
+   "grain_amount": 0.4,
+   "grain_size": 0.002,
+   "grain_chroma": 0.9,
+   "vignette_amount": 0.15,
+   "chromatic_aberration": 0.6,
+   "bloom_amount": 0.25
+  }
+ },
+ {
+  "id": "cyber-pink",
+  "name": "Cyber Pink",
+  "category": "digicam",
+  "tier": "pro",
+  "tagline": "Candy pink highlights and lilac shadows.",
+  "iso": "400",
+  "swatch": "#F48FB1",
+  "color": {
+   "film_response": 0.6,
+   "contrast": 1.4,
+   "mid_grey": 0.44,
+   "skin_protect": 0.55,
+   "temperature": 0.0,
+   "tint": 0.2,
+   "fade": 0.04,
+   "split": {
+    "shadow_hue": 290,
+    "shadow_sat": 0.35,
+    "highlight_hue": 350,
+    "highlight_sat": 0.3
+   }
+  },
+  "effects": {
+   "grain_amount": 0.2,
+   "grain_size": 0.0012,
+   "grain_chroma": 0.5,
+   "vignette_amount": 0.15,
+   "bloom_amount": 0.25
+  }
+ },
+ {
+  "id": "silver-400",
+  "name": "Silver 400",
+  "category": "bw",
+  "tier": "free",
+  "tagline": "Classic gritty street black & white.",
+  "iso": "400",
+  "swatch": "#6B6B6B",
+  "color": {
+   "film_response": 0.6,
+   "contrast": 1.75,
+   "mid_grey": 0.44,
+   "skin_protect": 0.55,
+   "monochrome": 1.0,
+   "fade": 0.02,
+   "hsl": {
+    "red": {
+     "hue": 0,
+     "sat": 0,
+     "lum": 0.3
+    },
+    "blue": {
+     "hue": 0,
+     "sat": 0,
+     "lum": -0.6
+    }
+   }
+  },
+  "effects": {
+   "grain_amount": 0.45,
+   "grain_size": 0.0015,
+   "grain_chroma": 0.0,
+   "vignette_amount": 0.2
+  }
+ },
+ {
+  "id": "silver-3200",
+  "name": "Silver 3200",
+  "category": "bw",
+  "tier": "pro",
+  "tagline": "Pushed to the limit: huge grain, inky shadows.",
+  "iso": "3200",
+  "swatch": "#3D3D3D",
+  "color": {
+   "film_response": 0.6,
+   "contrast": 2.1,
+   "mid_grey": 0.44,
+   "skin_protect": 0.55,
+   "monochrome": 1.0,
+   "fade": 0.03
+  },
+  "effects": {
+   "grain_amount": 0.85,
+   "grain_size": 0.0024,
+   "grain_chroma": 0.0,
+   "vignette_amount": 0.3
+  }
+ },
+ {
+  "id": "soft-mono",
+  "name": "Soft Mono",
+  "category": "bw",
+  "tier": "pro",
+  "tagline": "Gentle, creamy monochrome for portraits.",
+  "iso": "100",
+  "swatch": "#BDB6AA",
+  "color": {
+   "film_response": 0.6,
+   "contrast": 1.2,
+   "mid_grey": 0.44,
+   "skin_protect": 0.55,
+   "monochrome": 1.0,
+   "fade": 0.05,
+   "white_clip": 0.97,
+   "split": {
+    "shadow_hue": 60,
+    "shadow_sat": 0.06,
+    "highlight_hue": 70,
+    "highlight_sat": 0.06
+   }
+  },
+  "effects": {
+   "grain_amount": 0.15,
+   "grain_size": 0.0012,
+   "grain_chroma": 0.0,
+   "vignette_amount": 0.15
+  }
+ },
+ {
+  "id": "ink",
+  "name": "Ink",
+  "category": "bw",
+  "tier": "pro",
+  "tagline": "Graphic high-contrast mono with red-filter skies.",
+  "iso": "400",
+  "swatch": "#1C1C1C",
+  "color": {
+   "film_response": 0.6,
+   "contrast": 2.4,
+   "mid_grey": 0.44,
+   "skin_protect": 0.55,
+   "monochrome": 1.0,
+   "hsl": {
+    "blue": {
+     "hue": 0,
+     "sat": 0,
+     "lum": -1.0
+    },
+    "aqua": {
+     "hue": 0,
+     "sat": 0,
+     "lum": -0.6
+    },
+    "red": {
+     "hue": 0,
+     "sat": 0,
+     "lum": 0.4
+    }
+   }
+  },
+  "effects": {
+   "grain_amount": 0.3,
+   "grain_size": 0.0012,
+   "grain_chroma": 0.0,
+   "vignette_amount": 0.25
+  }
+ },
+ {
+  "id": "street-natural",
+  "name": "Street Natural",
+  "category": "street",
+  "tier": "pro",
+  "tagline": "Dense, deep color with controlled highlights.",
+  "iso": "200",
+  "swatch": "#8C6A4F",
+  "color": {
+   "film_response": 0.6,
+   "contrast": 1.6,
+   "mid_grey": 0.44,
+   "skin_protect": 0.55,
+   "saturation": -0.05,
+   "curve_master": [
+    {
+     "x": 0,
+     "y": 0.01
+    },
+    {
+     "x": 0.25,
+     "y": 0.2
+    },
+    {
+     "x": 0.5,
+     "y": 0.5
+    },
+    {
+     "x": 0.75,
+     "y": 0.8
+    },
+    {
+     "x": 1,
+     "y": 0.99
+    }
+   ],
+   "hsl": {
+    "blue": {
+     "hue": 0,
+     "sat": 0,
+     "lum": -0.4
+    },
+    "red": {
+     "hue": 0,
+     "sat": 0.05,
+     "lum": 0
+    }
+   }
+  },
+  "effects": {
+   "grain_amount": 0.1,
+   "grain_size": 0.0012,
+   "grain_chroma": 0.15,
+   "vignette_amount": 0.3
+  }
+ },
+ {
+  "id": "street-vivid",
+  "name": "Street Vivid",
+  "category": "street",
+  "tier": "pro",
+  "tagline": "Saturated rangefinder punch.",
+  "iso": "200",
+  "swatch": "#B5462F",
+  "color": {
+   "film_response": 0.6,
+   "contrast": 1.75,
+   "mid_grey": 0.44,
+   "skin_protect": 0.55,
+   "saturation": 0.15,
+   "hsl": {
+    "green": {
+     "hue": 0,
+     "sat": 0,
+     "lum": -0.5
+    }
+   }
+  },
+  "effects": {
+   "grain_amount": 0.1,
+   "grain_size": 0.0012,
+   "grain_chroma": 0.15,
+   "vignette_amount": 0.3
+  }
+ },
+ {
+  "id": "street-mono",
+  "name": "Street Mono HC",
+  "category": "street",
+  "tier": "pro",
+  "tagline": "Hard-light monochrome for shadows and silhouettes.",
+  "iso": "400",
+  "swatch": "#2B2B2B",
+  "color": {
+   "film_response": 0.6,
+   "contrast": 2.0,
+   "mid_grey": 0.44,
+   "skin_protect": 0.55,
+   "monochrome": 1.0,
+   "hsl": {
+    "red": {
+     "hue": 0,
+     "sat": 0,
+     "lum": 0.3
+    },
+    "orange": {
+     "hue": 0,
+     "sat": 0,
+     "lum": 0.2
+    },
+    "yellow": {
+     "hue": 0,
+     "sat": 0,
+     "lum": 0.2
+    }
+   }
+  },
+  "effects": {
+   "grain_amount": 0.25,
+   "grain_size": 0.0012,
+   "grain_chroma": 0.0,
+   "vignette_amount": 0.35
+  }
+ },
+ {
+  "id": "neon-800",
+  "name": "Neon 800",
+  "category": "neon",
+  "tier": "pro",
+  "tagline": "Rain-soaked neon nights. Cyan streets, magenta signs.",
+  "iso": "800",
+  "swatch": "#00B3B3",
+  "color": {
+   "film_response": 0.6,
+   "contrast": 1.6,
+   "mid_grey": 0.44,
+   "skin_protect": 0.7,
+   "temperature": -0.2,
+   "tint": 0.1,
+   "saturation": 0.15,
+   "hsl": {
+    "aqua": {
+     "hue": -5,
+     "sat": 0.2,
+     "lum": 0
+    },
+    "magenta": {
+     "hue": 0,
+     "sat": 0.2,
+     "lum": 0
+    },
+    "green": {
+     "hue": 20,
+     "sat": -0.3,
+     "lum": 0
+    }
+   },
+   "split": {
+    "shadow_hue": 195,
+    "shadow_sat": 0.35,
+    "highlight_hue": 330,
+    "highlight_sat": 0.15
+   }
+  },
+  "effects": {
+   "grain_amount": 0.35,
+   "grain_size": 0.0012,
+   "grain_chroma": 0.15,
+   "vignette_amount": 0.15,
+   "halation_amount": 0.5,
+   "halation_threshold": 0.6,
+   "halation_hue": 350,
+   "bloom_amount": 0.2
+  }
+ },
+ {
+  "id": "lantern",
+  "name": "Lantern",
+  "category": "neon",
+  "tier": "pro",
+  "tagline": "Warm red-and-gold night markets.",
+  "iso": "800",
+  "swatch": "#D35400",
+  "color": {
+   "film_response": 0.6,
+   "contrast": 1.55,
+   "mid_grey": 0.44,
+   "skin_protect": 0.55,
+   "temperature": 0.3,
+   "tint": 0.05,
+   "saturation": 0.1,
+   "hsl": {
+    "red": {
+     "hue": -4,
+     "sat": 0.15,
+     "lum": 0
+    },
+    "green": {
+     "hue": 25,
+     "sat": -0.4,
+     "lum": 0
+    },
+    "blue": {
+     "hue": -10,
+     "sat": -0.2,
+     "lum": 0
+    }
+   },
+   "split": {
+    "shadow_hue": 20,
+    "shadow_sat": 0.2,
+    "highlight_hue": 50,
+    "highlight_sat": 0.2
+   }
+  },
+  "effects": {
+   "grain_amount": 0.35,
+   "grain_size": 0.0012,
+   "grain_chroma": 0.15,
+   "vignette_amount": 0.15,
+   "halation_amount": 0.4,
+   "halation_hue": 30,
+   "bloom_amount": 0.2
+  }
+ },
+ {
+  "id": "harbor",
+  "name": "Harbor",
+  "category": "neon",
+  "tier": "pro",
+  "tagline": "Moody green-teal harbor lights.",
+  "iso": "400",
+  "swatch": "#2E8B57",
+  "color": {
+   "film_response": 0.6,
+   "contrast": 1.5,
+   "mid_grey": 0.44,
+   "skin_protect": 0.55,
+   "temperature": -0.1,
+   "tint": -0.12,
+   "saturation": -0.05,
+   "split": {
+    "shadow_hue": 160,
+    "shadow_sat": 0.3,
+    "highlight_hue": 60,
+    "highlight_sat": 0.15
+   }
+  },
+  "effects": {
+   "grain_amount": 0.3,
+   "grain_size": 0.0012,
+   "grain_chroma": 0.15,
+   "vignette_amount": 0.15,
+   "halation_amount": 0.3
+  }
+ }
+]
